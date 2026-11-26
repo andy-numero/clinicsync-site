@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ClinicSync: Know More</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&amp;family=Inter:wght@400;600&amp;display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <nav id="top" aria-label="Sections">
+    <div class="bar">
+      <a class="brand" href="#top" aria-label="Back to top"><img src="logo.png" alt=""><span class="name">ClinicSync</span></a>
+      <button type="button" class="menu" aria-expanded="false" aria-controls="links">Menu</button>
+      <div class="links" id="links">
+        <a href="#about">About</a>
+        <a href="#features">Features</a>
+        <a href="#process">Process</a>
+        <a href="#coming">Coming next</a>
+        <a href="#faq">FAQ</a>
+        <a href="#team">Team</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="wrap">
+
+    <section id="about">
+      <h2>Why ClinicSync?</h2>
+      <p><b>A Desktop-Based Clinic Management Information System</b></p>
+      <p>Designed for HealthGuide Diagnostic Clinic and Laboratory, ClinicSync brings patient records into one searchable system for the Doctor and Assistant.</p>
+      <div class="pair">
+        <div>
+          <b>BEFORE</b>Logbooks and index cards, searched by hand</div>
+        <div>
+          <b>WITH CLINICSYNC</b>Centralized digital records that are easy to search</div>
+      </div>
+    </section>
+
+    <section id="background">
+      <h2>The story behind it</h2>
+      <p>HealthGuide Diagnostic Clinic and Laboratory records patient information and lab results in logbooks, while the doctor's diagnoses, findings and prescriptions are written on index cards.</p>
+      <p>Finding a record means searching these files by hand. It is harder when a patient returns after a long time, and it can interrupt the clinic's workflow and lengthen waiting time.</p>
+    </section>
+
+    <section id="goals">
+      <h2>Objectives</h2>
+      <ul>
+        <li>Register and store patient information in a centralized database</li>
+        <li>Search records quickly by name or identifying details</li>
+        <li>Improve the organization and accuracy of medical records</li>
+        <li>Support faster and more efficient service to patients</li>
+      </ul>
+    </section>
+
+    <section id="features">
+      <h2>Features</h2>
+      <p>Tap a feature to learn more.</p>
+      <details>
+        <summary>Role-based accounts</summary>
+        <p>Authorized users sign in with their own credentials, and access depends on their role.</p>
+      </details>
+      <details>
+        <summary>Patient records, including allergies</summary>
+        <p>Each patient record includes allergies, along with the first, middle (optional) and last name, address, contact number and complete patient history. Patients can be registered, updated and archived.</p>
+      </details>
+      <details>
+        <summary>Patient record search</summary>
+        <p>Search by name to open the profile, consultation history, diagnoses, prescriptions, vital signs and lab results.</p>
+      </details>
+      <details>
+        <summary>Consultation records</summary>
+        <p>Each consultation stores symptoms, medical findings, diagnosis and date. Previous consultations are kept for future reference.</p>
+      </details>
+      <details>
+        <summary>Vital signs</summary>
+        <p>Temperature, weight, and systolic and diastolic blood pressure, linked to a specific consultation.</p>
+      </details>
+      <details>
+        <summary>Medications</summary>
+        <p>Medication name, dosage, frequency, duration and instructions, linked to the consultation.</p>
+      </details>
+      <details>
+        <summary>Lab results</summary>
+        <p>Laboratory reports are uploaded as PDF files with the upload date and saved to the patient's record.</p>
+      </details>
+      <details>
+        <summary>Backup and recovery</summary>
+        <p>Create system backups and restore records from backup files to protect clinic data.</p>
+      </details>
+    </section>
+
+    <section id="flow">
+      <h2>How it works</h2>
+      <ol>
+        <li><b>Register or search</b><span>The Assistant finds the patient or creates a new profile.</span></li>
+        <li><b>Review history</b><span>The Doctor checks past consultations and lab results.</span></li>
+        <li><b>Record the visit</b><span>Findings, diagnosis, vital signs and medicines are saved.</span></li>
+        <li><b>Retrieve anytime</b><span>The record is ready for the next visit.</span></li>
+      </ol>
+    </section>
+
+    <section id="process">
+      <h2>Old process vs. ClinicSync</h2>
+      <details>
+        <summary>Current manual process</summary>
+        <p>The patient arrives, logbooks are searched by hand, the doctor reviews index cards, findings and prescriptions are handwritten, lab findings are written and then typed, and records are stored physically.</p>
+      </details>
+      <details>
+        <summary>Proposed process</summary>
+        <p>The patient is searched or registered in ClinicSync, the doctor opens the digital record, findings, vital signs and medicines are saved, lab results are uploaded to the profile, and records can be retrieved through search.</p>
+      </details>
+    </section>
+
+    <section id="data">
+      <h2>What the database stores</h2>
+      <dl>
+        <div>
+          <dt>User</dt>
+          <dd>Login credentials and roles</dd>
+        </div>
+        <div>
+          <dt>Patient</dt>
+          <dd>Demographic and contact information, including allergies</dd>
+        </div>
+        <div>
+          <dt>Record</dt>
+          <dd>Consultation records, symptoms, signs and diagnoses</dd>
+        </div>
+        <div>
+          <dt>VitalSigns</dt>
+          <dd>Patient vital signs</dd>
+        </div>
+        <div>
+          <dt>RecordMedication</dt>
+          <dd>Prescribed medicines</dd>
+        </div>
+        <div>
+          <dt>LabResult</dt>
+          <dd>Uploaded laboratory reports</dd>
+        </div>
+        <div>
+          <dt>Clinic</dt>
+          <dd>Clinic information</dd>
+        </div>
+      </dl>
+    </section>
+
+    <section id="coming" class="next">
+      <h2>Coming next</h2>
+      <p>Our panel's recommendations are in progress and are not in today's demo.</p>
+      <ul>
+        <li>Super admin role</li>
+        <li>Access control checklist for every role</li>
+        <li>Billing, which the super admin can enable or disable</li>
+        <li>Dashboard</li>
+        <li>Time of consultation</li>
+        <li>Lab request template in print view</li>
+        <li>Medical certificate integration</li>
+      </ul>
+    </section>
+
+    <section id="benefits">
+      <h2>Who benefits</h2>
+      <dl>
+        <div>
+          <dt>Clinic staff</dt>
+          <dd>Quick access to lab results, diagnoses and prescriptions</dd>
+        </div>
+        <div>
+          <dt>Patients</dt>
+          <dd>Faster service and better organized medical information</dd>
+        </div>
+        <div>
+          <dt>Clinic management</dt>
+          <dd>Better record organization and less reliance on paper</dd>
+        </div>
+        <div>
+          <dt>Other small clinics</dt>
+          <dd>A possible reference for moving from manual to digital records</dd>
+        </div>
+      </dl>
+    </section>
+
+    <section id="research">
+      <h2>What research says</h2>
+      <p><b>Chimbo and Motsi (2024)</b> found that electronic health records help reduce medical errors through better data accuracy and access.</p>
+      <p><b>Elepaño et al. (2025)</b> found that these systems improve care in Philippine primary care, but training and user adaptation remain challenges.</p>
+      <p>ClinicSync responds by focusing on a simple, easy-to-learn system for a small clinic.</p>
+    </section>
+
+    <section>
+      <h2>Behind the system</h2>
+      <dl>
+        <div>
+          <dt>Interface</dt>
+          <dd>React, Tailwind CSS, Shadcn UI</dd>
+        </div>
+        <div>
+          <dt>Server</dt>
+          <dd>TypeScript, Node.js, Express</dd>
+        </div>
+        <div>
+          <dt>Database</dt>
+          <dd>PostgreSQL, Prisma ORM</dd>
+        </div>
+        <div>
+          <dt>Desktop app</dt>
+          <dd>Electron</dd>
+        </div>
+      </dl>
+    </section>
+
+    <section>
+      <h2>Scope and limitations</h2>
+      <p>ClinicSync manages records inside the clinic. It has no web or remote access, no AI or automated diagnosis, and no integration with external hospital or laboratory systems.</p>
+    </section>
+
+    <section id="faq">
+      <h2>Common questions</h2>
+      <details>
+        <summary>Is it a website?</summary>
+        <p>No. It is a desktop application installed on clinic computers.</p>
+      </details>
+      <details>
+        <summary>Can records be accessed from home?</summary>
+        <p>No. It does not support remote or web-based access.</p>
+      </details>
+      <details>
+        <summary>Does it diagnose patients?</summary>
+        <p>No. It manages records and is not meant for medical decision-making.</p>
+      </details>
+      <details>
+        <summary>Can another clinic use it?</summary>
+        <p>It was designed for HealthGuide, so other clinics with different processes may need modifications.</p>
+      </details>
+      <details>
+        <summary>What affects data accuracy?</summary>
+        <p>Records are only as accurate as the information that authorized staff enter.</p>
+      </details>
+    </section>
+
+    <section id="team">
+      <h2>Meet the proponents</h2>
+      <ul class="team">
+        <li>Andrea Amor L. De Castro</li>
+        <li>Vryon Gabrielle B. Antonio</li>
+        <li>John David D. Parungao</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>Thank you for visiting our booth!<br>Bachelor of Science in Information Technology<br>STI College of Tanay · Capstone Project 2026</footer>
+  <script src="script.js"></script>
+</body>
+</html>
